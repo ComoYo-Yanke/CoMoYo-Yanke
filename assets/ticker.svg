@@ -8,7 +8,7 @@
   </defs>
   <g>
     <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="22s" repeatCount="indefinite"/>
-    <text x="0" y="30" font-size="20" font-weight="700" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" fill="url(#tg)" textLength="900" lengthAdjust="spacing">✦ Java · Go · Python · TypeScript · JavaScript · Vue · Spring Boot · Node.js · Electron · Godot ✦</text>
-    <text x="900" y="30" font-size="20" font-weight="700" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" fill="url(#tg)" textLength="900" lengthAdjust="spacing">✦ Java · Go · Python · TypeScript · JavaScript · Vue · Spring Boot · Node.js · Electron · Godot ✦</text>
+    <text x="0" y="30" font-size="19" font-weight="700" font-family="'Segoe UI', 'Yu Gothic UI', 'Microsoft YaHei', sans-serif" fill="url(#tg)" textLength="900" lengthAdjust="spacing">(๑•̀ㅂ•́)و✧ Java · Go · Python · TypeScript · JavaScript · Vue · Spring Boot · Node.js · Electron · Godot ヾ(≧▽≦*)o</text>
+    <text x="900" y="30" font-size="19" font-weight="700" font-family="'Segoe UI', 'Yu Gothic UI', 'Microsoft YaHei', sans-serif" fill="url(#tg)" textLength="900" lengthAdjust="spacing">(๑•̀ㅂ•́)و✧ Java · Go · Python · TypeScript · JavaScript · Vue · Spring Boot · Node.js · Electron · Godot ヾ(≧▽≦*)o</text>
   </g>
 </svg>
