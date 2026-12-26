@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="130" viewBox="0 0 140 130">
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset="1" stop-color="#ffe9d6"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="2.6s" repeatCount="indefinite"/>
+
+    <!-- tail -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-10 104 92; 12 104 92; -10 104 92" dur="2s" repeatCount="indefinite"/>
+      <path d="M102 96 C122 92 130 74 122 60 C118 52 108 54 110 62 C116 72 110 82 100 84 Z" fill="#ffd9c0"/>
+    </g>
+
+    <!-- body -->
+    <ellipse cx="70" cy="98" rx="38" ry="26" fill="url(#fur)"/>
+
+    <!-- ears -->
+    <path d="M40 50 L32 20 L60 38 Z" fill="#fffdf8" stroke="#f2c9b0" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M100 50 L108 20 L80 38 Z" fill="#fffdf8" stroke="#f2c9b0" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M41 44 L37 28 L52 38 Z" fill="#ffb3c9"/>
+    <path d="M99 44 L103 28 L88 38 Z" fill="#ffb3c9"/>
+
+    <!-- head -->
+    <ellipse cx="70" cy="66" rx="40" ry="34" fill="url(#fur)"/>
+
+    <!-- blush -->
+    <ellipse cx="46" cy="76" rx="8" ry="4" fill="#ff9db3" opacity="0.55"/>
+    <ellipse cx="94" cy="76" rx="8" ry="4" fill="#ff9db3" opacity="0.55"/>
+
+    <!-- eyes (open) -->
+    <g>
+      <ellipse cx="54" cy="64" rx="7" ry="8.5" fill="#3a3350"/>
+      <ellipse cx="86" cy="64" rx="7" ry="8.5" fill="#3a3350"/>
+      <circle cx="51.5" cy="61" r="2.6" fill="#ffffff"/>
+      <circle cx="83.5" cy="61" r="2.6" fill="#ffffff"/>
+      <animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.88;0.92;0.96;1" dur="3.8s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.88;0.92;0.96;1" dur="3.8s" repeatCount="indefinite"/>
+      <path d="M46 64 Q54 69 62 64" stroke="#3a3350" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M78 64 Q86 69 94 64" stroke="#3a3350" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+
+    <!-- nose & mouth -->
+    <path d="M67 72 L73 72 L70 76 Z" fill="#ff8fa3"/>
+    <path d="M70 76 Q64 82 60 77 M70 76 Q76 82 80 77" stroke="#c98a7a" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+    <!-- whiskers -->
+    <path d="M30 68 L16 64 M30 74 L16 76 M110 68 L124 64 M110 74 L124 76" stroke="#e8c4ae" stroke-width="1.6" stroke-linecap="round"/>
+
+    <!-- paws -->
+    <ellipse cx="52" cy="118" rx="12" ry="7" fill="#fffdf8" stroke="#f2c9b0" stroke-width="1.5"/>
+    <ellipse cx="88" cy="118" rx="12" ry="7" fill="#fffdf8" stroke="#f2c9b0" stroke-width="1.5"/>
+
+    <!-- bell -->
+    <circle cx="70" cy="96" r="5" fill="#ffd166"/>
+    <circle cx="68.5" cy="94.5" r="1.5" fill="#fff3c4"/>
+
+    <!-- sparkle -->
+    <g fill="#ffd166">
+      <path d="M118 28 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 z">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="1.6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+</svg>
